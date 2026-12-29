@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 407" width="840" height="407" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>先选段，再选页，最后加偏移</title>
+<rect x="0" y="0" width="840" height="407" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">先选段，再选页，最后加偏移</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 21 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="420" y="98" font-size="18" font-weight="500" fill="#48637a" text-anchor="middle">每页 4 KB，每段从第 0 页开始编号。箭头右侧为实际页框。</text>
+<rect x="24" y="120" width="201" height="47" rx="8" fill="#e9eff5"/>
+<text x="124.5" y="149.96" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">0  代码 · 10 KB</text>
+<rect x="245" y="120" width="183" height="47" rx="8" fill="#dfedff"/>
+<text x="336.5" y="149.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">页 0  →  框 4</text>
+<rect x="437" y="120" width="183" height="47" rx="8" fill="#dfedff"/>
+<text x="528.5" y="149.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">页 1  →  框 7</text>
+<rect x="629" y="120" width="183" height="47" rx="8" fill="#dfedff"/>
+<text x="720.5" y="149.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">页 2  →  框 2</text>
+<rect x="24" y="181" width="201" height="47" rx="8" fill="#d7f4e9"/>
+<text x="124.5" y="210.96" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">1  数据 · 6 KB</text>
+<rect x="245" y="181" width="183" height="47" rx="8" fill="#dfedff"/>
+<text x="336.5" y="210.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">页 0  →  框 0</text>
+<rect x="437" y="181" width="183" height="47" rx="8" fill="#09695e"/>
+<text x="528.5" y="210.62" font-size="18" font-weight="650" fill="#fff" text-anchor="middle">页 1  →  框 6</text>
+<rect x="24" y="242" width="201" height="47" rx="8" fill="#e9eff5"/>
+<text x="124.5" y="271.96" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">2  栈 · 4 KB</text>
+<rect x="245" y="242" width="183" height="47" rx="8" fill="#dfedff"/>
+<text x="336.5" y="271.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">页 0  →  框 3</text>
+<rect x="24" y="310" width="241.33333333333334" height="53" rx="8" fill="#d7f4e9"/>
+<text x="144.66666666666669" y="342.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">段 1 · 页 1 · 偏移 500</text>
+<rect x="299.33333333333337" y="310" width="241.33333333333334" height="53" rx="8" fill="#d7f4e9"/>
+<text x="420.00000000000006" y="342.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">找到框 6</text>
+<path d="M271.33333333333337 336 L293.33333333333337 336" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 336 L285.70803733421263 340.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 336 L285.70803733421263 331.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="310" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="695.3333333333334" y="342.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">6 × 4096 + 500</text>
+<path d="M546.6666666666667 336 L568.6666666666667 336" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 336 L561.041370667546 340.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 336 L561.041370667546 331.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420" y="384" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">物理地址 25076。一共用了 6 个页框，共 24 KB，末页共浪费 4 KB。</text>
+</svg>

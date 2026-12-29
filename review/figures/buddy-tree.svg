@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 477" width="840" height="477" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>释放 B 后，哪两块仍不能合并？</title>
+<rect x="0" y="0" width="840" height="477" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">释放 B 后，哪两块仍不能合并？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">习题 7.7</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M448 128 L322 165" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M448 128 L711 165" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M322 207 L194 244" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M322 207 L524 244" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M194 286 L97 323" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M194 286 L287 323" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M524 286 L464 323" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M524 286 L637 323" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M287 365 L211 395" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<path d="M287 365 L363 395" stroke="#48637a" stroke-width="2" stroke-linecap="round"/>
+<rect x="382" y="86" width="132" height="42" rx="8" fill="#e9eff5"/>
+<text x="448" y="113.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">1024</text>
+<rect x="256" y="165" width="132" height="42" rx="8" fill="#e9eff5"/>
+<text x="322" y="192.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">512</text>
+<rect x="645" y="165" width="132" height="42" rx="8" fill="#d7f4e9"/>
+<text x="711" y="192.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">空闲 512</text>
+<rect x="128" y="244" width="132" height="42" rx="8" fill="#e9eff5"/>
+<text x="194" y="271.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">256</text>
+<rect x="458" y="244" width="132" height="42" rx="8" fill="#e9eff5"/>
+<text x="524" y="271.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">256</text>
+<rect x="31" y="323" width="132" height="42" rx="8" fill="#d7f4e9"/>
+<text x="97" y="350.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">空闲 128</text>
+<rect x="221" y="323" width="132" height="42" rx="8" fill="#e9eff5"/>
+<text x="287" y="350.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">128</text>
+<rect x="398" y="323" width="132" height="42" rx="8" fill="#dfedff"/>
+<text x="464" y="350.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">C · 128</text>
+<rect x="571" y="323" width="132" height="42" rx="8" fill="#d7f4e9"/>
+<text x="637" y="350.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">空闲 128</text>
+<rect x="145" y="395" width="132" height="42" rx="8" fill="#d7f4e9"/>
+<text x="211" y="422.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">空闲 64</text>
+<rect x="297" y="395" width="132" height="42" rx="8" fill="#ffedd0"/>
+<text x="363" y="422.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">D · 64</text>
+<text x="762" y="274" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">单位 KB</text>
+<text x="622" y="419" font-size="18" font-weight="650" fill="#99500c" text-anchor="middle">空闲 64 的伙伴是 D</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 377" width="840" height="377" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>两次通知，保证车门在正确的时刻开关</title>
+<rect x="0" y="0" width="840" height="377" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">两次通知，保证车门在正确的时刻开关</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">5.pdf · 第 16 页</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="150" y="98" font-size="20" font-weight="650" fill="#2259a6" text-anchor="middle">售票员</text>
+<text x="689" y="98" font-size="20" font-weight="650" fill="#09695e" text-anchor="middle">司机</text>
+<rect x="24" y="121" width="265" height="51" rx="8" fill="#dfedff"/>
+<text x="156.5" y="152.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">关门后 V(S_Door)</text>
+<rect x="551" y="121" width="265" height="51" rx="8" fill="#d7f4e9"/>
+<text x="683.5" y="152.62" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">P(S_Door) 后启动</text>
+<text x="420" y="141" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">门已关</text>
+<path d="M298 155 L542 155" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M542 155 L534.3747040008792 159.78067578128795" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M542 155 L534.3747040008792 150.21932421871205" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="190" width="265" height="51" rx="8" fill="#dfedff"/>
+<text x="156.5" y="221.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">售票</text>
+<rect x="551" y="190" width="265" height="51" rx="8" fill="#d7f4e9"/>
+<text x="683.5" y="221.62" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">正常驾驶</text>
+<text x="420" y="210" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">可同时进行</text>
+<rect x="24" y="259" width="265" height="51" rx="8" fill="#dfedff"/>
+<text x="156.5" y="290.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">P(S_Stop) 后开门</text>
+<rect x="551" y="259" width="265" height="51" rx="8" fill="#d7f4e9"/>
+<text x="683.5" y="290.62" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">停车后 V(S_Stop)</text>
+<text x="420" y="279" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">车已停</text>
+<path d="M542 293 L298 293" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M298 293 L305.62529599912074 288.2193242187121" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M298 293 L305.62529599912074 297.7806757812879" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420" y="354" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">两个信号量初值都为 0。一把互斥锁只能限制同时进入，无法单独保证谁先做。</text>
+</svg>

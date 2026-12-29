@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" width="840" height="390" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>两人都看到锁空着，结果一起进去了</title>
+<rect x="0" y="0" width="840" height="390" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">两人都看到锁空着，结果一起进去了</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 11 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="215" y="96" font-size="20" font-weight="650" fill="#2259a6" text-anchor="middle">执行者 A</text>
+<text x="625" y="96" font-size="20" font-weight="650" fill="#09695e" text-anchor="middle">执行者 B</text>
+<rect x="24" y="110" width="380" height="38" rx="8" fill="#dfedff"/>
+<text x="214" y="135.12" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">① 看到 lock 为 false</text>
+<rect x="436" y="156" width="380" height="38" rx="8" fill="#d7f4e9"/>
+<text x="626" y="181.12" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">② 也看到 lock 为 false</text>
+<rect x="436" y="202" width="380" height="38" rx="8" fill="#d7f4e9"/>
+<text x="626" y="227.12" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">③ 设为 true，进入临界区</text>
+<rect x="24" y="248" width="380" height="38" rx="8" fill="#dfedff"/>
+<text x="214" y="273.12" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">④ 从赋值处继续，设为 true</text>
+<rect x="436" y="248" width="380" height="38" rx="8" fill="#d7f4e9"/>
+<text x="626" y="273.12" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">仍在临界区</text>
+<rect x="24" y="294" width="380" height="38" rx="8" fill="#fee7e3"/>
+<text x="214" y="319.12" font-size="18" font-weight="650" fill="#a8322d" text-anchor="middle">⑤ 进入临界区</text>
+<rect x="436" y="294" width="380" height="38" rx="8" fill="#fee7e3"/>
+<text x="626" y="319.12" font-size="18" font-weight="650" fill="#a8322d" text-anchor="middle">仍在临界区</text>
+<path d="M64 155 L64 240" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M64 240 L59.219324218712046 232.37470400087926" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M64 240 L68.78067578128795 232.37470400087926" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="88" y="203" font-size="16" font-weight="500" fill="#48637a" text-anchor="start">A 暂停，保存下一条指令的位置</text>
+<text x="420" y="367" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">检查和置锁之间可以被打断。恢复 A 时，CPU 不会替它重新执行检查。</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 112 97" width="224" height="194" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>水果盘参与者的小图</title>
+<rect x="-6" y="-6" width="112" height="97" fill="#fff" rx="6"/>
+<ellipse cx="50" cy="44" rx="29" ry="17" fill="#94a3b8" fill-opacity=".13" stroke="#94a3b8" />
+<text x="50" y="49" font-size="21" text-anchor="middle">🍎</text>
+<text x="50" y="15" font-size="10" text-anchor="middle" fill="currentColor">父亲</text>
+<text x="17" y="78" font-size="10" text-anchor="middle" fill="currentColor">儿子</text>
+<text x="83" y="78" font-size="10" text-anchor="middle" fill="currentColor">女儿</text>
+<path d="M50 18 V26 M22 58 L17 67 M78 58 L83 67" stroke="currentColor" />
+</svg>

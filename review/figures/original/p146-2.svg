@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 248" width="704" height="496" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>100 次访问，90 次命中 Cache 后还剩几次</title>
+<rect x="-6" y="-6" width="352" height="248" fill="#fff" rx="6"/>
+<rect x="108" y="5" width="124" height="38" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".09" />
+<text x="170" y="29" font-size="13" text-anchor="middle" fill="currentColor">100次访问</text>
+<path d="M170 43 V55 H67 V79 M170 55 H252 V79" stroke="currentColor" fill="none" />
+<text x="92" y="67" font-size="10" fill="#16a34a">90%</text>
+<text x="263" y="67" font-size="10" fill="#d97706">10%</text>
+<rect x="6" y="80" width="122" height="60" rx="5" stroke="#16a34a" fill="#16a34a" fill-opacity=".12" />
+<text x="67" y="100" text-anchor="middle" font-size="12" fill="currentColor">Cache命中</text>
+<text x="67" y="124" text-anchor="middle" font-size="19" font-weight="bold" fill="currentColor">90次</text>
+<rect x="192" y="80" width="122" height="60" rx="5" stroke="#d97706" fill="#d97706" fill-opacity=".12" />
+<text x="253" y="100" text-anchor="middle" font-size="12" fill="currentColor">Cache未命中</text>
+<text x="253" y="124" text-anchor="middle" font-size="19" font-weight="bold" fill="currentColor">10次</text>
+<path d="M253 140 V155 H177 V178 M253 155 H286 V178" stroke="currentColor" fill="none" />
+<text x="182" y="167" font-size="10" fill="#16a34a">60%</text>
+<text x="290" y="167" font-size="10" fill="#d97706">40%</text>
+<rect x="128" y="179" width="99" height="50" rx="5" stroke="#2563eb" fill="#2563eb" fill-opacity=".1" />
+<text x="177.5" y="197" font-size="11" text-anchor="middle" fill="currentColor">主存命中</text>
+<text x="177.5" y="218" font-size="17" text-anchor="middle" font-weight="bold" fill="currentColor">6次</text>
+<rect x="236" y="179" width="99" height="50" rx="5" stroke="#d97706" fill="#d97706" fill-opacity=".1" />
+<text x="285.5" y="197" font-size="11" text-anchor="middle" fill="currentColor">访问磁盘</text>
+<text x="285.5" y="218" font-size="17" text-anchor="middle" font-weight="bold" fill="currentColor">4次</text>
+</svg>

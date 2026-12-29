@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 364" width="840" height="364" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>请求段页式，先判越界，再看页面是否驻留</title>
+<rect x="0" y="0" width="840" height="364" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">请求段页式，先判越界，再看页面是否驻留</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 8 章补充 3</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="112" font-size="18" font-weight="600" fill="#142e46" text-anchor="start">16 位地址</text>
+<rect x="176" y="82" width="112" height="48" rx="8" fill="#eee7ff"/>
+<text x="232" y="112.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">段 · 1 位</text>
+<rect x="291" y="82" width="145" height="48" rx="8" fill="#dfedff"/>
+<text x="363.5" y="112.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页 · 3 位</text>
+<rect x="439" y="82" width="374" height="48" rx="8" fill="#d7f4e9"/>
+<text x="626" y="112.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">偏移 · 12 位</text>
+<rect x="24" y="148" width="241.33333333333334" height="53" rx="8" fill="#eee7ff"/>
+<text x="144.66666666666669" y="180.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">0  |  001</text>
+<rect x="299.33333333333337" y="148" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="420.00000000000006" y="180.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">第 1 页在范围内</text>
+<path d="M271.33333333333337 174 L293.33333333333337 174" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 174 L285.70803733421263 178.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 174 L285.70803733421263 169.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="148" width="241.33333333333334" height="53" rx="8" fill="#ffedd0"/>
+<text x="695.3333333333334" y="180.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">In = 0，缺页</text>
+<path d="M546.6666666666667 174 L568.6666666666667 174" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 174 L561.041370667546 178.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 174 L561.041370667546 169.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="207" width="241.33333333333334" height="53" rx="8" fill="#eee7ff"/>
+<text x="144.66666666666669" y="239.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">1  |  110</text>
+<rect x="299.33333333333337" y="207" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="420.00000000000006" y="239.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">第 6 页在范围内</text>
+<path d="M271.33333333333337 233 L293.33333333333337 233" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 233 L285.70803733421263 237.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 233 L285.70803733421263 228.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="207" width="241.33333333333334" height="53" rx="8" fill="#d7f4e9"/>
+<text x="695.3333333333334" y="239.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">框 5 → 21759</text>
+<path d="M546.6666666666667 233 L568.6666666666667 233" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 233 L561.041370667546 237.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 233 L561.041370667546 228.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="266" width="241.33333333333334" height="53" rx="8" fill="#eee7ff"/>
+<text x="144.66666666666669" y="298.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">1  |  111</text>
+<rect x="299.33333333333337" y="266" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="420.00000000000006" y="298.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">第 7 页超过上限 6</text>
+<path d="M271.33333333333337 292 L293.33333333333337 292" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 292 L285.70803733421263 296.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 292 L285.70803733421263 287.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="266" width="241.33333333333334" height="53" rx="8" fill="#fee7e3"/>
+<text x="695.3333333333334" y="298.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">段错误，停止</text>
+<path d="M546.6666666666667 292 L568.6666666666667 292" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 292 L561.041370667546 296.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 292 L561.041370667546 287.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420" y="341" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">本题段表给的是最大合法页号。若题目给的是页数，判断时要严格小于页数。</text>
+</svg>

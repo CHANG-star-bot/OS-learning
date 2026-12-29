@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 122" width="704" height="244" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>输入、计算与保留结果</title>
+<rect x="-6" y="-6" width="352" height="122" fill="#fff" rx="6"/>
+<rect x="5" y="8" width="163" height="49" rx="4" fill="#d97706" fill-opacity=".17" stroke="#d97706" />
+<rect x="172" y="8" width="163" height="49" rx="4" fill="#16a34a" fill-opacity=".17" stroke="#16a34a" />
+<text x="86" y="27" font-size="13" text-anchor="middle" fill="currentColor">I/O：输入数字</text>
+<text x="86" y="45" font-size="12" text-anchor="middle" fill="currentColor">5ms</text>
+<text x="253" y="27" font-size="13" text-anchor="middle" fill="currentColor">CPU：乘法计算</text>
+<text x="253" y="45" font-size="12" text-anchor="middle" fill="currentColor">5ms</text>
+<path d="M253 59 V76 M248 71 L253 76 L258 71" fill="none" stroke="currentColor" />
+<text x="253" y="95" font-size="12" text-anchor="middle" fill="currentColor">结果保留在变量 b 中</text>
+</svg>

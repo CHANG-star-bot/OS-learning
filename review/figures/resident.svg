@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>程序有 5 页，为什么只占 3 个页框？</title>
+<rect x="0" y="0" width="840" height="320" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">程序有 5 页，为什么只占 3 个页框？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 22 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="110" font-size="19" font-weight="650" fill="#142e46" text-anchor="start">逻辑空间</text>
+<rect x="166" y="81" width="124" height="45" rx="8" fill="#d7f4e9"/>
+<text x="228" y="109.96000000000001" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">页 0</text>
+<rect x="296" y="81" width="124" height="45" rx="8" fill="#d7f4e9"/>
+<text x="358" y="109.96000000000001" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">页 1</text>
+<rect x="426" y="81" width="124" height="45" rx="8" fill="#ffedd0"/>
+<text x="488" y="109.96000000000001" font-size="19" font-weight="650" fill="#99500c" text-anchor="middle">页 2</text>
+<rect x="556" y="81" width="124" height="45" rx="8" fill="#d7f4e9"/>
+<text x="618" y="109.96000000000001" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">页 3</text>
+<rect x="686" y="81" width="124" height="45" rx="8" fill="#ffedd0"/>
+<text x="748" y="109.96000000000001" font-size="19" font-weight="650" fill="#99500c" text-anchor="middle">页 4</text>
+<text x="24" y="228" font-size="19" font-weight="650" fill="#142e46" text-anchor="start">物理内存</text>
+<rect x="166" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="184.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="206.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="225" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="247" y="196" width="37" height="48" rx="8" fill="#d7f4e9"/>
+<text x="265.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">页1</text>
+<rect x="287.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="306" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="328" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="346.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="368.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="387" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="409" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="427.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="449.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="468" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="490" y="196" width="37" height="48" rx="8" fill="#d7f4e9"/>
+<text x="508.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">页0</text>
+<rect x="530.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="549" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="571" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="589.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="611.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="630" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="652" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="670.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="692.5" y="196" width="37" height="48" rx="8" fill="#d7f4e9"/>
+<text x="711" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">页3</text>
+<rect x="733" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="751.5" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<rect x="773.5" y="196" width="37" height="48" rx="8" fill="#e9eff5"/>
+<text x="792" y="225.1" font-size="15" font-weight="650" fill="#09695e" text-anchor="middle">·</text>
+<text x="489" y="165" font-size="18" font-weight="500" fill="#48637a" text-anchor="middle">3 页驻留内存，另外 2 页暂不驻留</text>
+<text x="489" y="270" font-size="17" font-weight="500" fill="#48637a" text-anchor="middle">16 个物理页框，每框 4 KB。灰色表示其他用途或空闲。</text>
+<text x="420" y="297" font-size="16" font-weight="550" fill="#48637a" text-anchor="middle">逻辑空间 20 KB，物理内存 64 KB，当前驻留数据 12 KB。图为示例，忽略页表开销。</text>
+</svg>

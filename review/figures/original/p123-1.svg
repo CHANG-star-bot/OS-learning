@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 190" width="704" height="380" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>满缓冲区中两次 P 的错误次序</title>
+<rect x="-6" y="-6" width="352" height="190" fill="#fff" rx="6"/>
+<rect x="5" y="48" width="114" height="82" rx="7" fill="#2563eb" fill-opacity=".09" stroke="#2563eb" />
+<text x="62" y="71" font-size="15" font-weight="bold" text-anchor="middle" fill="currentColor">生产者</text>
+<text x="62" y="93" font-size="12" text-anchor="middle" fill="currentColor">持有 mutex</text>
+<text x="62" y="114" font-size="12" text-anchor="middle" fill="#dc2626">阻塞</text>
+<rect x="221" y="48" width="114" height="82" rx="7" fill="#d97706" fill-opacity=".09" stroke="#d97706" />
+<text x="278" y="71" font-size="15" font-weight="bold" text-anchor="middle" fill="currentColor">消费者</text>
+<text x="278" y="93" font-size="12" text-anchor="middle" fill="currentColor">已申请商品</text>
+<text x="278" y="114" font-size="12" text-anchor="middle" fill="#dc2626">阻塞</text>
+<path d="M62 48 V29 H278 V46 m-5 -5 l5 5 5 -5" stroke="#dc2626" stroke-width="1.6" fill="none" />
+<text x="170" y="18" font-size="12" text-anchor="middle" fill="currentColor">等待消费者取走商品，腾出空位</text>
+<path d="M278 130 V150 H62 V132 m-5 5 l5 -5 5 5" stroke="#dc2626" stroke-width="1.6" fill="none" />
+<text x="170" y="169" font-size="12" text-anchor="middle" fill="currentColor">等待生产者释放 mutex</text>
+</svg>

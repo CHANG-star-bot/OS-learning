@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 207" width="704" height="414" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>找不到安全序列能说明什么</title>
+<rect x="-6" y="-6" width="352" height="207" fill="#fff" rx="6"/>
+<rect x="3" y="3" width="334" height="189" rx="9" fill="none" stroke="currentColor" stroke-opacity=".4" />
+<text x="170" y="24" text-anchor="middle" font-size="13" fill="currentColor">系统的所有状态</text>
+<rect x="14" y="37" width="125" height="143" rx="7" stroke="#16a34a" fill="#16a34a" fill-opacity=".09" />
+<text x="76" y="94" text-anchor="middle" font-size="16" font-weight="bold" fill="#16a34a">安全状态</text>
+<text x="76" y="117" text-anchor="middle" font-size="12" fill="#16a34a">存在安全序列</text>
+<rect x="149" y="37" width="177" height="143" rx="7" stroke="#d97706" fill="#d97706" fill-opacity=".08" />
+<text x="237" y="61" text-anchor="middle" font-size="16" font-weight="bold" fill="#d97706">不安全状态</text>
+<text x="237" y="81" text-anchor="middle" font-size="12" fill="#d97706">不存在安全序列</text>
+<rect x="166" y="101" width="143" height="64" rx="6" stroke="#dc2626" fill="#dc2626" fill-opacity=".12" />
+<text x="237" y="127" text-anchor="middle" font-size="15" font-weight="bold" fill="#dc2626">死锁状态</text>
+<text x="237" y="147" text-anchor="middle" font-size="11" fill="#dc2626">已经无法继续推进</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 182" width="704" height="364" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>谁发出信号，谁等待信号</title>
+<rect x="-6" y="-6" width="352" height="182" fill="#fff" rx="6"/>
+<text x="75" y="18" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">创造条件的进程</text>
+<text x="265" y="18" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">等待条件的进程</text>
+<rect x="5" y="34" width="140" height="45" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".09" />
+<text x="75" y="61" font-size="13" text-anchor="middle" fill="currentColor">完成任务</text>
+<path d="M75 80 V105 m-4 -5 l4 5 4 -5" stroke="currentColor" fill="none" />
+<rect x="5" y="107" width="140" height="45" rx="5" stroke="#16a34a" fill="#16a34a" fill-opacity=".12" />
+<text x="75" y="134" font-size="15" font-weight="bold" text-anchor="middle" fill="#16a34a">V(S)</text>
+<rect x="195" y="34" width="140" height="45" rx="5" stroke="#2563eb" fill="#2563eb" fill-opacity=".12" />
+<text x="265" y="61" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563eb">P(S)</text>
+<path d="M265 80 V105 m-4 -5 l4 5 4 -5" stroke="currentColor" fill="none" />
+<rect x="195" y="107" width="140" height="45" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".09" />
+<text x="265" y="134" font-size="13" text-anchor="middle" fill="currentColor">执行后续任务</text>
+<path d="M145 129 H170 V56 H193 m-5 -4 l5 4 -5 4" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="4 3" fill="none" />
+</svg>

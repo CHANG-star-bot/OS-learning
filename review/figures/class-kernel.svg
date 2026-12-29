@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 395" width="840" height="395" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>A 做阻塞式 I/O，B 和 C 还能跑吗？</title>
+<rect x="0" y="0" width="840" height="395" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">A 做阻塞式 I/O，B 和 C 还能跑吗？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">4.pdf · 第 5 页</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="216" y="99" font-size="20" font-weight="650" fill="#142e46" text-anchor="middle">多对一</text>
+<rect x="37" y="120" width="102" height="44" rx="8" fill="#ffedd0"/>
+<text x="88" y="147.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">线程 A</text>
+<path d="M88 173 L216 228" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M216 228 L207.1067401335885 229.3820017903297" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M216 228 L210.88142236346286 220.59728678262206" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="165" y="120" width="102" height="44" rx="8" fill="#dfedff"/>
+<text x="216" y="147.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">线程 B</text>
+<path d="M216 173 L216 228" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M216 228 L211.21932421871205 220.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M216 228 L220.78067578128795 220.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="293" y="120" width="102" height="44" rx="8" fill="#dfedff"/>
+<text x="344" y="147.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">线程 C</text>
+<path d="M344 173 L216 228" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M216 228 L221.11857763653714 220.59728678262206" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M216 228 L224.8932598664115 229.3820017903297" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="85" y="237" width="262" height="44" rx="8" fill="#fee7e3"/>
+<text x="216" y="265.12" font-size="18" font-weight="650" fill="#a8322d" text-anchor="middle">唯一内核线程 K 阻塞</text>
+<text x="216" y="324" font-size="19" font-weight="650" fill="#a8322d" text-anchor="middle">三条执行路线一起等</text>
+<text x="621" y="99" font-size="20" font-weight="650" fill="#142e46" text-anchor="middle">一对一</text>
+<rect x="442" y="120" width="102" height="44" rx="8" fill="#ffedd0"/>
+<text x="493" y="147.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">线程 A</text>
+<path d="M493 173 L493 228" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M493 228 L488.2193242187121 220.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M493 228 L497.7806757812879 220.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="437" y="237" width="112" height="44" rx="8" fill="#fee7e3"/>
+<text x="493" y="264.44" font-size="16" font-weight="650" fill="#a8322d" text-anchor="middle">K1 阻塞</text>
+<rect x="570" y="120" width="102" height="44" rx="8" fill="#dfedff"/>
+<text x="621" y="147.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">线程 B</text>
+<path d="M621 173 L621 228" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M621 228 L616.219324218712 220.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M621 228 L625.780675781288 220.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="565" y="237" width="112" height="44" rx="8" fill="#d7f4e9"/>
+<text x="621" y="264.44" font-size="16" font-weight="650" fill="#09695e" text-anchor="middle">K2 可运行</text>
+<rect x="698" y="120" width="102" height="44" rx="8" fill="#dfedff"/>
+<text x="749" y="147.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">线程 C</text>
+<path d="M749 173 L749 228" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M749 228 L744.219324218712 220.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M749 228 L753.780675781288 220.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="693" y="237" width="112" height="44" rx="8" fill="#d7f4e9"/>
+<text x="749" y="264.44" font-size="16" font-weight="650" fill="#09695e" text-anchor="middle">K3 可运行</text>
+<text x="621" y="324" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">其余两个仍有调度机会</text>
+<text x="420" y="372" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">看内核能调度几条执行路线。假设只有 A 需要这次 I/O，其他任务互不依赖。</text>
+</svg>

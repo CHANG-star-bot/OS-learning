@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 322" width="704" height="644" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>接纳作业、换入换出与分配 CPU</title>
+<rect x="-6" y="-6" width="352" height="322" fill="#fff" rx="6"/>
+<rect x="80" y="5" width="180" height="37" rx="6" stroke="#64748b" fill="#64748b" fill-opacity=".1" />
+<text x="170" y="28" text-anchor="middle" font-size="13" fill="currentColor">外存中的后备作业</text>
+<path d="M170 42 V100 m-5 -6 l5 6 5 -6" stroke="#2563eb" stroke-width="1.7" fill="none" />
+<text x="184" y="65" font-size="12" fill="#2563eb">高级调度</text>
+<text x="184" y="80" font-size="11" fill="currentColor">接纳作业</text>
+<rect x="5" y="101" width="330" height="200" rx="8" stroke="#64748b" stroke-dasharray="5 3" fill="none" />
+<text x="15" y="119" font-size="11" fill="currentColor">内存</text>
+<rect x="20" y="138" width="125" height="40" rx="5" stroke="#2563eb" fill="#2563eb" fill-opacity=".09" />
+<text x="82.5" y="163" font-size="13" text-anchor="middle" fill="currentColor">就绪队列</text>
+<rect x="216" y="138" width="102" height="40" rx="5" stroke="#16a34a" fill="#16a34a" fill-opacity=".09" />
+<text x="267" y="163" font-size="14" text-anchor="middle" fill="currentColor">CPU</text>
+<path d="M145 158 H214 m-5 -4 l5 4 -5 4" stroke="#16a34a" stroke-width="1.6" fill="none" />
+<text x="180" y="147" font-size="11" text-anchor="middle" fill="#16a34a">低级调度</text>
+<rect x="20" y="245" width="125" height="38" rx="5" stroke="#d97706" fill="#d97706" fill-opacity=".08" />
+<text x="82.5" y="269" font-size="13" text-anchor="middle" fill="currentColor">阻塞队列</text>
+<path d="M267 178 V264 H147 m5 -4 l-5 4 5 4 M82 245 V180 m-4 5 l4 -5 4 5" stroke="currentColor" stroke-opacity=".5" fill="none" />
+<rect x="210" y="7" width="0" height="0" fill="none" />
+<rect x="5" y="55" width="105" height="35" rx="5" stroke="#d97706" fill="#d97706" fill-opacity=".08" />
+<text x="57" y="77" text-anchor="middle" font-size="11" fill="currentColor">外存挂起进程</text>
+<path d="M40 90 V136 m-4 -5 l4 5 4 -5 M66 138 V92 m-4 5 l4 -5 4 5" stroke="#d97706" fill="none" stroke-width="1.5" />
+<text x="78" y="112" fill="#d97706" font-size="11">中级调度</text>
+<text x="78" y="126" fill="#d97706" font-size="10">换入换出</text>
+</svg>

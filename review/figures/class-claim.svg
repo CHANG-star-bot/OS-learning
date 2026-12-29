@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>P1 获批后，第二个请求从哪一行算？</title>
+<rect x="0" y="0" width="840" height="400" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">P1 获批后，第二个请求从哪一行算？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">6.pdf · 第 11 页</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="97" font-size="18" font-weight="500" fill="#48637a" text-anchor="start">三类资源的总量为 (10, 5, 7)。先处理 P1 的请求，再处理 P4 的请求。</text>
+<rect x="24" y="123" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="144.66666666666669" y="155.96" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">空闲 (3, 3, 2)</text>
+<rect x="299.33333333333337" y="123" width="241.33333333333334" height="53" rx="8" fill="#d7f4e9"/>
+<text x="420.00000000000006" y="155.96" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">给 P1 (1, 0, 2)</text>
+<path d="M271.33333333333337 149 L293.33333333333337 149" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 149 L285.70803733421263 153.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 149 L285.70803733421263 144.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="123" width="241.33333333333334" height="53" rx="8" fill="#d7f4e9"/>
+<text x="695.3333333333334" y="155.96" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">实际剩 (2, 3, 0)</text>
+<path d="M546.6666666666667 149 L568.6666666666667 149" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 149 L561.041370667546 153.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 149 L561.041370667546 144.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M695 184 L695 207" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M695 207 L690.219324218712 199.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M695 207 L699.780675781288 199.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="216" width="792" height="50" rx="8" fill="#eee7ff"/>
+<text x="420" y="247.12" font-size="18" font-weight="650" fill="#66429d" text-anchor="middle">试算结束，Work 可以回到 (10, 5, 7)。实际可用量仍是 (2, 3, 0)。</text>
+<rect x="24" y="283" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="144.66666666666669" y="316.3" font-size="20" font-weight="650" fill="#142e46" text-anchor="middle">P4 请求 (3, 3, 0)</text>
+<rect x="299.33333333333337" y="283" width="241.33333333333334" height="53" rx="8" fill="#ffedd0"/>
+<text x="420.00000000000006" y="316.3" font-size="20" font-weight="650" fill="#142e46" text-anchor="middle">第一类 3 > 2</text>
+<path d="M271.33333333333337 309 L293.33333333333337 309" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 309 L285.70803733421263 313.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 309 L285.70803733421263 304.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="283" width="241.33333333333334" height="53" rx="8" fill="#fee7e3"/>
+<text x="695.3333333333334" y="316.3" font-size="20" font-weight="650" fill="#142e46" text-anchor="middle">暂时等待</text>
+<path d="M546.6666666666667 309 L568.6666666666667 309" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 309 L561.041370667546 313.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 309 L561.041370667546 304.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420" y="377" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">银行家算法中，安全序列只是在纸上推演。不能把模拟释放的资源拿去分配。</text>
+</svg>

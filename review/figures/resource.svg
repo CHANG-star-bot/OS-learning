@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 365" width="840" height="365" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>多一份资源，环路就可能被打破</title>
+<rect x="0" y="0" width="840" height="365" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">多一份资源，环路就可能被打破</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 12 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="44" y="89" width="168" height="56" rx="8" fill="#dfedff"/>
+<text x="128" y="123.46000000000001" font-size="19" font-weight="650" fill="#2259a6" text-anchor="middle">P0</text>
+<rect x="424" y="89" width="168" height="56" rx="8" fill="#ffedd0"/>
+<text x="508" y="123.46000000000001" font-size="19" font-weight="650" fill="#99500c" text-anchor="middle">R2 · 两份</text>
+<rect x="424" y="231" width="168" height="56" rx="8" fill="#dfedff"/>
+<text x="508" y="265.46" font-size="19" font-weight="650" fill="#2259a6" text-anchor="middle">P1</text>
+<rect x="44" y="231" width="168" height="56" rx="8" fill="#ffedd0"/>
+<text x="128" y="265.46" font-size="19" font-weight="650" fill="#99500c" text-anchor="middle">R1 · 一份</text>
+<rect x="696" y="89" width="116" height="56" rx="8" fill="#d7f4e9"/>
+<text x="754" y="123.46000000000001" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">P2</text>
+<path d="M219 117 L415 117" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M415 117 L407.37470400087926 121.78067578128795" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M415 117 L407.37470400087926 112.21932421871205" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<text x="315" y="104" font-size="16" font-weight="500" fill="#99500c" text-anchor="middle">请求</text>
+<path d="M509 153 L509 224" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M509 224 L504.2193242187121 216.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M509 224 L513.780675781288 216.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="522" y="195" font-size="16" font-weight="500" fill="#09695e" text-anchor="start">分配</text>
+<path d="M415 259 L219 259" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M219 259 L226.62529599912074 254.21932421871205" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M219 259 L226.62529599912074 263.7806757812879" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<text x="315" y="247" font-size="16" font-weight="500" fill="#99500c" text-anchor="middle">请求</text>
+<path d="M128 224 L128 153" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M128 153 L132.78067578128795 160.62529599912074" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M128 153 L123.21932421871205 160.62529599912074" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="140" y="195" font-size="16" font-weight="500" fill="#09695e" text-anchor="start">分配</text>
+<path d="M600 117 L688 117" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M688 117 L680.3747040008792 121.78067578128795" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M688 117 L680.3747040008792 112.21932421871205" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="644" y="104" font-size="16" font-weight="500" fill="#09695e" text-anchor="middle">分配</text>
+<path d="M753 153 L753 219" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M753 219 L748.219324218712 211.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M753 219 L757.780675781288 211.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="730" y="250" font-size="18" font-weight="600" fill="#09695e" text-anchor="middle">能独立完成</text>
+<text x="730" y="278" font-size="18" font-weight="600" fill="#09695e" text-anchor="middle">释放一份 R2</text>
+<text x="420" y="342" font-size="16" font-weight="550" fill="#48637a" text-anchor="middle">P2 释放一份 R2 → P0 完成并释放 R1 → P1 完成。若 P2 也得等 R1，三者就卡住了。</text>
+</svg>

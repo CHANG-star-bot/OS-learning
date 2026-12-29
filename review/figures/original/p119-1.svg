@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 178" width="704" height="356" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>车位与通道形成循环等待</title>
+<rect x="-6" y="-6" width="352" height="178" fill="#fff" rx="6"/>
+<rect x="5" y="45" width="115" height="76" rx="7" stroke="#2563eb" fill="#2563eb" fill-opacity=".09" />
+<text x="62.5" y="68" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">进入的汽车</text>
+<text x="62.5" y="88" font-size="12" text-anchor="middle" fill="currentColor">占有通道</text>
+<text x="62.5" y="108" font-size="12" text-anchor="middle" fill="#dc2626">阻塞</text>
+<rect x="220" y="45" width="115" height="76" rx="7" stroke="#d97706" fill="#d97706" fill-opacity=".09" />
+<text x="277.5" y="68" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">离开的汽车</text>
+<text x="277.5" y="88" font-size="12" text-anchor="middle" fill="currentColor">占有车位</text>
+<text x="277.5" y="108" font-size="12" text-anchor="middle" fill="#dc2626">阻塞</text>
+<path d="M62.5 45 V24 H277.5 V43 m-5 -5 l5 5 5 -5" stroke="#dc2626" stroke-width="1.5" fill="none" />
+<text x="170" y="15" text-anchor="middle" font-size="12" fill="currentColor">等待空车位</text>
+<path d="M277.5 121 V145 H62.5 V123 m-5 5 l5 -5 5 5" stroke="#dc2626" stroke-width="1.5" fill="none" />
+<text x="170" y="162" text-anchor="middle" font-size="12" fill="currentColor">等待通道释放</text>
+</svg>

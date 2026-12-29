@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 345" width="840" height="345" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>设备打断 CPU 后，原程序从哪儿接着跑？</title>
+<rect x="0" y="0" width="840" height="345" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">设备打断 CPU 后，原程序从哪儿接着跑？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">1.pdf · 第 9 页</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="25" y="94" font-size="18" font-weight="600" fill="#48637a" text-anchor="start">设备</text>
+<rect x="138" y="74" width="231" height="39" rx="8" fill="#ffedd0"/>
+<text x="253.5" y="99.28" font-size="17" font-weight="650" fill="#99500c" text-anchor="middle">发出中断请求</text>
+<path d="M253 116 L253 137" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M253 137 L248.21932421871205 129.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M253 137 L257.7806757812879 129.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="25" y="167" font-size="18" font-weight="600" fill="#48637a" text-anchor="start">处理器</text>
+<rect x="138" y="141" width="231" height="43" rx="8" fill="#dfedff"/>
+<text x="253.5" y="168.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">在指令边界响应</text>
+<path d="M377 162 L406 162" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M406 162 L398.37470400087926 166.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M406 162 L398.37470400087926 157.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="414" y="141" width="188" height="43" rx="8" fill="#dfedff"/>
+<text x="508" y="168.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">保存返回信息</text>
+<path d="M508 189 L508 207" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M508 207 L503.2193242187121 199.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M508 207 L512.780675781288 199.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="25" y="239" font-size="18" font-weight="600" fill="#48637a" text-anchor="start">内核</text>
+<rect x="138" y="214" width="464" height="43" rx="8" fill="#d7f4e9"/>
+<text x="370" y="241.62" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">保存必要现场，服务设备，再恢复现场</text>
+<path d="M609 235 L642 235" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M642 235 L634.3747040008792 239.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M642 235 L634.3747040008792 230.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="651" y="214" width="163" height="43" rx="8" fill="#dfedff"/>
+<text x="732.5" y="241.62" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">中断返回</text>
+<text x="420" y="292" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">如果没有切换任务，原程序从已完成指令的下一条继续。</text>
+<text x="420" y="322" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">这里只画可屏蔽的外部设备中断。要重试本条指令的缺页异常见第 22 课。</text>
+</svg>

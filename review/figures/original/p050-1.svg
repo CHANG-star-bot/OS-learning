@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 362" width="704" height="724" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>银行家算法的安全性检查循环</title>
+<rect x="-6" y="-6" width="352" height="362" fill="#fff" rx="6"/>
+<rect x="80" y="5" width="180" height="42" rx="6" stroke="currentColor" stroke-opacity=".5" fill="currentColor" fill-opacity=".04" />
+<text x="170" y="22" text-anchor="middle" font-size="12" fill="currentColor">Work = Available</text>
+<text x="170" y="38" text-anchor="middle" font-size="12" fill="currentColor">Finish全部初始化为false</text>
+<path d="M170 47 V70 m-4 -5 l4 5 4 -5" stroke="currentColor" fill="none" />
+<path d="M170 70 L278 109 L170 148 L62 109 Z" stroke="#2563eb" fill="#2563eb" fill-opacity=".07" />
+<text x="170" y="104" text-anchor="middle" font-size="12" fill="currentColor">存在未完成进程</text>
+<text x="170" y="121" text-anchor="middle" font-size="12" fill="currentColor">Need ≤ Work？</text>
+<path d="M170 148 V176 m-4 -5 l4 5 4 -5" stroke="#16a34a" fill="none" />
+<text x="179" y="165" font-size="11" fill="#16a34a">是</text>
+<rect x="74" y="176" width="192" height="50" rx="6" stroke="#16a34a" fill="#16a34a" fill-opacity=".07" />
+<text x="170" y="195" text-anchor="middle" font-size="12" fill="currentColor">Work += Allocation[i]</text>
+<text x="170" y="213" text-anchor="middle" font-size="12" fill="currentColor">Finish[i] = true</text>
+<path d="M74 201 H26 V109 H60 m-5 -4 l5 4 -5 4" stroke="currentColor" stroke-opacity=".7" fill="none" />
+<text x="33" y="158" font-size="11" fill="currentColor">重复</text>
+<path d="M278 109 H319 V245 H170 V259 m-4 -5 l4 5 4 -5" stroke="currentColor" fill="none" />
+<text x="288" y="100" font-size="11" fill="currentColor">否</text>
+<path d="M170 259 L262 282 L170 305 L78 282 Z" stroke="#2563eb" fill="#2563eb" fill-opacity=".07" />
+<text x="170" y="286" text-anchor="middle" font-size="11" fill="currentColor">Finish全部为true？</text>
+<path d="M78 282 H60 V318 M262 282 H280 V318" stroke="currentColor" fill="none" />
+<text x="43" y="303" font-size="11" fill="#16a34a">是</text>
+<text x="285" y="303" font-size="11" fill="#dc2626">否</text>
+<rect x="5" y="318" width="110" height="30" rx="5" stroke="#16a34a" fill="#16a34a" fill-opacity=".08" />
+<text x="60" y="337" text-anchor="middle" font-size="13" fill="#16a34a">安全状态</text>
+<rect x="225" y="318" width="110" height="30" rx="5" stroke="#dc2626" fill="#dc2626" fill-opacity=".08" />
+<text x="280" y="337" text-anchor="middle" font-size="13" fill="#dc2626">不安全状态</text>
+</svg>

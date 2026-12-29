@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 112 97" width="224" height="194" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>生产者和消费者的小图</title>
+<rect x="-6" y="-6" width="112" height="97" fill="#fff" rx="6"/>
+<rect x="3" y="28" width="24" height="28" rx="4" fill="#2563eb" fill-opacity=".2" stroke="#2563eb" />
+<rect x="38" y="24" width="25" height="36" rx="3" fill="none" stroke="currentColor" />
+<rect x="42" y="29" width="17" height="11" fill="#d97706" fill-opacity=".5" />
+<rect x="42" y="44" width="17" height="11" fill="#d97706" fill-opacity=".5" />
+<rect x="74" y="28" width="23" height="28" rx="4" fill="#16a34a" fill-opacity=".2" stroke="#16a34a" />
+<path d="M28 42 H36 M32 38 L36 42 L32 46 M64 42 H72 M68 38 L72 42 L68 46" stroke="currentColor" fill="none" />
+<text x="15" y="73" font-size="9" fill="currentColor" text-anchor="middle">生产</text>
+<text x="85" y="73" font-size="9" fill="currentColor" text-anchor="middle">消费</text>
+</svg>

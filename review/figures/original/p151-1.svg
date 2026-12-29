@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 122" width="704" height="244" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>读数据和处理数据可以耗时不同</title>
+<rect x="-6" y="-6" width="352" height="122" fill="#fff" rx="6"/>
+<rect x="8" y="8" width="94" height="62" rx="6" fill="#d97706" fill-opacity=".13" stroke="#d97706" />
+<text x="55" y="28" font-size="12" text-anchor="middle" fill="currentColor">读取数据</text>
+<text x="55" y="47" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">2.5ms</text>
+<path d="M107 39 H120 M115 34 L120 39 L115 44" stroke="currentColor" fill="none" />
+<rect x="125" y="8" width="207" height="62" rx="6" fill="#16a34a" fill-opacity=".13" stroke="#16a34a" />
+<text x="228" y="28" font-size="12" text-anchor="middle" fill="currentColor">对数据进行大量计算</text>
+<text x="228" y="47" font-size="17" font-weight="bold" text-anchor="middle" fill="currentColor">5ms</text>
+<text x="170" y="94" text-anchor="middle" font-size="12" fill="currentColor">读取和计算是两种不同的工作</text>
+</svg>

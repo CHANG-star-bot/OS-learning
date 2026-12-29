@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 345" width="840" height="345" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>逻辑地址 4635，分三步换成物理地址</title>
+<rect x="0" y="0" width="840" height="345" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">逻辑地址 4635，分三步换成物理地址</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 8 章补充 2</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="113" font-size="18" font-weight="600" fill="#142e46" text-anchor="start">逻辑地址</text>
+<rect x="176" y="83" width="200" height="48" rx="8" fill="#dfedff"/>
+<text x="276" y="113.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页号 2 · 5 位</text>
+<rect x="379" y="83" width="434" height="48" rx="8" fill="#d7f4e9"/>
+<text x="596" y="113.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页内偏移 539 · 11 位</text>
+<text x="24" y="182" font-size="18" font-weight="650" fill="#142e46" text-anchor="start">页表</text>
+<rect x="176" y="151" width="156" height="46" rx="8" fill="#e9eff5"/>
+<text x="254" y="179.78" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">页 0 → 框 5</text>
+<rect x="336" y="151" width="156" height="46" rx="8" fill="#e9eff5"/>
+<text x="414" y="179.78" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">页 1 → 框 3</text>
+<rect x="496" y="151" width="156" height="46" rx="8" fill="#dfedff"/>
+<text x="574" y="179.78" font-size="17" font-weight="650" fill="#2259a6" text-anchor="middle">页 2 → 框 7</text>
+<rect x="656" y="151" width="156" height="46" rx="8" fill="#e9eff5"/>
+<text x="734" y="179.78" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">页 3 → 框 6</text>
+<path d="M574 202 L574 218" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M574 218 L569.219324218712 210.37470400087926" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M574 218 L578.780675781288 210.37470400087926" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="24" y="256" font-size="18" font-weight="600" fill="#142e46" text-anchor="start">物理地址</text>
+<rect x="176" y="226" width="200" height="48" rx="8" fill="#dfedff"/>
+<text x="276" y="256.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页框号 7</text>
+<rect x="379" y="226" width="434" height="48" rx="8" fill="#d7f4e9"/>
+<text x="596" y="256.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页内偏移仍为 539</text>
+<text x="420" y="322" font-size="16" font-weight="550" fill="#48637a" text-anchor="middle">4635 = 2 × 2048 + 539。查表后，7 × 2048 + 539 = 14875。</text>
+</svg>

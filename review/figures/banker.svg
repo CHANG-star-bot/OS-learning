@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" width="840" height="450" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>P5 先拿到资源，能让所有进程完成吗？</title>
+<rect x="0" y="0" width="840" height="450" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">P5 先拿到资源，能让所有进程完成吗？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">作业 6.5(d)</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="420" y="98" font-size="18" font-weight="500" fill="#48637a" text-anchor="middle">请求 (3, 2, 3, 2) 后逐行检查。表中资源始终按 A、B、C、D 排列。</text>
+<text x="63" y="139" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">进程</text>
+<text x="185" y="139" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">完成前 Work</text>
+<text x="355" y="139" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">剩余 Need</text>
+<text x="530" y="139" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">归还已分配量</text>
+<text x="721" y="139" font-size="17" font-weight="650" fill="#48637a" text-anchor="middle">完成后 Work</text>
+<rect x="23" y="151" width="794" height="37" rx="5" fill="#e9eff5"/>
+<text x="63" y="176" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">P1</text>
+<text x="185" y="176" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">3  1  2  2</text>
+<text x="355" y="176" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">2  1  2  2</text>
+<text x="530" y="176" font-size="18" font-weight="650" fill="#48637a" text-anchor="middle">0  1  1  1</text>
+<text x="721" y="176" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">3  2  3  3</text>
+<rect x="23" y="191" width="794" height="37" rx="5" fill="#d7f4e9"/>
+<text x="63" y="216" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">P5</text>
+<text x="185" y="216" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">3  2  3  3</text>
+<text x="355" y="216" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">0  2  0  1</text>
+<text x="530" y="216" font-size="18" font-weight="650" fill="#48637a" text-anchor="middle">4  2  4  3</text>
+<text x="721" y="216" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">7  4  7  6</text>
+<rect x="23" y="231" width="794" height="37" rx="5" fill="#e9eff5"/>
+<text x="63" y="256" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">P3</text>
+<text x="185" y="256" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">7  4  7  6</text>
+<text x="355" y="256" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">2  3  3  1</text>
+<text x="530" y="256" font-size="18" font-weight="650" fill="#48637a" text-anchor="middle">1  0  0  1</text>
+<text x="721" y="256" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">8  4  7  7</text>
+<rect x="23" y="271" width="794" height="37" rx="5" fill="#fff"/>
+<text x="63" y="296" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">P4</text>
+<text x="185" y="296" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">8  4  7  7</text>
+<text x="355" y="296" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">4  1  2  1</text>
+<text x="530" y="296" font-size="18" font-weight="650" fill="#48637a" text-anchor="middle">1  1  0  0</text>
+<text x="721" y="296" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">9  5  7  7</text>
+<rect x="23" y="311" width="794" height="37" rx="5" fill="#e9eff5"/>
+<text x="63" y="336" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">P0</text>
+<text x="185" y="336" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">9  5  7  7</text>
+<text x="355" y="336" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">7  5  3  4</text>
+<text x="530" y="336" font-size="18" font-weight="650" fill="#48637a" text-anchor="middle">2  0  2  1</text>
+<text x="721" y="336" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">11  5  9  8</text>
+<rect x="23" y="351" width="794" height="37" rx="5" fill="#fff"/>
+<text x="63" y="376" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">P2</text>
+<text x="185" y="376" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">11  5  9  8</text>
+<text x="355" y="376" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">3  4  4  2</text>
+<text x="530" y="376" font-size="18" font-weight="650" fill="#48637a" text-anchor="middle">4  1  0  2</text>
+<text x="721" y="376" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">15  6  9  10</text>
+<text x="420" y="427" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">绿色行后 B 类只有 4 份，P0 要 5 份。先让 P3、P4 完成，再选 P0。</text>
+</svg>

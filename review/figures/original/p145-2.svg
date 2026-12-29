@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 247" width="704" height="494" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>运行、就绪、阻塞三态转换</title>
+<rect x="-6" y="-6" width="352" height="247" fill="#fff" rx="6"/>
+<defs>
+<marker id="pArrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+<path d="M0 0 L6 3 L0 6" fill="currentColor" />
+</marker>
+</defs>
+<rect x="8" y="22" width="110" height="58" rx="8" fill="#2563eb" fill-opacity=".12" stroke="#2563eb" />
+<text x="63" y="46" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563eb">就绪态</text>
+<text x="63" y="65" font-size="11" text-anchor="middle" fill="currentColor">等待CPU</text>
+<rect x="222" y="22" width="110" height="58" rx="8" fill="#16a34a" fill-opacity=".12" stroke="#16a34a" />
+<text x="277" y="46" font-size="15" font-weight="bold" text-anchor="middle" fill="#16a34a">运行态</text>
+<text x="277" y="65" font-size="11" text-anchor="middle" fill="currentColor">正在执行</text>
+<rect x="115" y="165" width="110" height="58" rx="8" fill="#d97706" fill-opacity=".12" stroke="#d97706" />
+<text x="170" y="189" font-size="15" font-weight="bold" text-anchor="middle" fill="#d97706">阻塞态</text>
+<text x="170" y="208" font-size="11" text-anchor="middle" fill="currentColor">等待事件</text>
+<path d="M118 36 H221" stroke="currentColor" fill="none" marker-end="url(#pArrow)" />
+<text x="170" y="27" font-size="11" text-anchor="middle" fill="currentColor">获得CPU</text>
+<path d="M222 67 H119" stroke="currentColor" fill="none" marker-end="url(#pArrow)" />
+<text x="170" y="87" font-size="11" text-anchor="middle" fill="currentColor">时间片用完</text>
+<path d="M277 81 V132 Q277 194 226 194" fill="none" stroke="currentColor" marker-end="url(#pArrow)" />
+<text x="270" y="112" text-anchor="end" font-size="11" fill="currentColor">请求I/O等</text>
+<text x="270" y="127" text-anchor="end" font-size="11" fill="currentColor">等待事件</text>
+<path d="M114 194 Q63 194 63 132 V81" stroke="currentColor" fill="none" marker-end="url(#pArrow)" />
+<text x="71" y="135" font-size="11" fill="currentColor">I/O完成</text>
+<text x="71" y="149" font-size="11" fill="currentColor">事件发生</text>
+</svg>

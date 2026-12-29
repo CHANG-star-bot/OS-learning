@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 102" width="704" height="204" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>做饭完成后才能吃饭</title>
+<rect x="-6" y="-6" width="352" height="102" fill="#fff" rx="6"/>
+<rect x="5" y="5" width="115" height="66" rx="6" stroke="#2563eb" fill="#2563eb" fill-opacity=".1" />
+<text x="62.5" y="29" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程A</text>
+<text x="62.5" y="51" text-anchor="middle" font-size="13" fill="currentColor">做饭</text>
+<rect x="220" y="5" width="115" height="66" rx="6" stroke="#16a34a" fill="#16a34a" fill-opacity=".1" />
+<text x="277.5" y="29" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程B</text>
+<text x="277.5" y="51" text-anchor="middle" font-size="13" fill="currentColor">吃饭</text>
+<path d="M122 38 H216 M210 33 L216 38 L210 43" stroke="currentColor" fill="none" stroke-width="1.5" />
+<text x="170" y="27" text-anchor="middle" font-size="11" fill="currentColor">饭做好了</text>
+<text x="170" y="86" text-anchor="middle" font-size="11" fill="currentColor">必须先做饭，再吃饭</text>
+</svg>

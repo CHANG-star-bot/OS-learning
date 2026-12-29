@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 262" width="704" height="524" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>先用页表长度检查页号，再查询页表</title>
+<rect x="-6" y="-6" width="352" height="262" fill="#fff" rx="6"/>
+<rect x="85" y="5" width="170" height="35" rx="4" fill="#64748b" />
+<text x="170" y="27" text-anchor="middle" font-size="12" fill="white">CPU产生逻辑地址</text>
+<path d="M170 40 V58" stroke="#94a3b8" stroke-width="1.5" />
+<rect x="85" y="58" width="170" height="35" rx="4" fill="#dbeafe" />
+<text x="170" y="80" text-anchor="middle" font-size="12" fill="#1e40af">提取逻辑页号 P</text>
+<path d="M170 93 V110" stroke="#94a3b8" stroke-width="1.5" />
+<path d="M170 110 L265 145 L170 180 L75 145 Z" fill="#94a3b8" fill-opacity="0.125" stroke="#94a3b8" />
+<text x="170" y="141" text-anchor="middle" font-size="12" fill="currentColor">P ≥ PTLR？</text>
+<text x="170" y="157" text-anchor="middle" font-size="10" fill="currentColor">检查是否越界</text>
+<path d="M75 145 H55 V205 M265 145 H285 V205" stroke="#94a3b8" stroke-width="1.5" fill="none" />
+<text x="45" y="137" font-size="11" fill="#dc2626">是</text>
+<text x="289" y="137" font-size="11" fill="#0d9488">否</text>
+<rect x="5" y="205" width="130" height="38" rx="4" fill="#fee2e2" />
+<text x="70" y="228" text-anchor="middle" font-size="12" fill="#991b1b">产生越界异常</text>
+<rect x="205" y="205" width="130" height="38" rx="4" fill="#ccfbf1" />
+<text x="270" y="228" text-anchor="middle" font-size="12" fill="#115e59">正常查询页表</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 418" width="840" height="418" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>CPU 同样忙 6 分钟，利用率为什么翻倍？</title>
+<rect x="0" y="0" width="840" height="418" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">CPU 同样忙 6 分钟，利用率为什么翻倍？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">2.pdf · 第 7 页</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="25" y="116" font-size="19" font-weight="650" fill="#142e46" text-anchor="start">单道</text>
+<rect x="124" y="88" width="113" height="43" rx="5" fill="#dfedff"/>
+<text x="180.5" y="116" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">作业 1</text>
+<text x="123" y="152" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">0</text>
+<rect x="239" y="88" width="343" height="43" rx="5" fill="#d7f4e9"/>
+<text x="410.5" y="116" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">作业 2</text>
+<text x="238" y="152" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">5</text>
+<rect x="584" y="88" width="228" height="43" rx="5" fill="#ffedd0"/>
+<text x="698" y="116" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">作业 3</text>
+<text x="583" y="152" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">20</text>
+<text x="813" y="152" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">30</text>
+<text x="25" y="205" font-size="18" font-weight="600" fill="#142e46" text-anchor="start">多道</text>
+<rect x="123" y="179" width="115" height="39" rx="8" fill="#dfedff"/>
+<text x="180.5" y="204.28" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">作业 1</text>
+<text x="25" y="255" font-size="18" font-weight="600" fill="#142e46" text-anchor="start"></text>
+<rect x="123" y="229" width="345" height="39" rx="8" fill="#d7f4e9"/>
+<text x="295.5" y="254.28" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">作业 2</text>
+<text x="25" y="305" font-size="18" font-weight="600" fill="#142e46" text-anchor="start"></text>
+<rect x="123" y="279" width="230" height="39" rx="8" fill="#ffedd0"/>
+<text x="238" y="304.28" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">作业 3</text>
+<path d="M468 160 L468 327" stroke="#09695e" stroke-width="2" stroke-linecap="round"/>
+<text x="478" y="203" font-size="17" font-weight="600" fill="#09695e" text-anchor="start">15 分钟全部结束</text>
+<text x="420" y="355" font-size="20" font-weight="650" fill="#142e46" text-anchor="middle">单道 6 ÷ 30 = 20%           多道 6 ÷ 15 = 40%</text>
+<text x="420" y="395" font-size="16" font-weight="550" fill="#48637a" text-anchor="middle">色块表示这段时间有该作业在进行，可能在做 I/O。三条并排不表示 CPU 同时执行三条指令。</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 308" width="840" height="308" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>页表项里，为什么不用再存偏移？</title>
+<rect x="0" y="0" width="840" height="308" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">页表项里，为什么不用再存偏移？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">20.16</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="117" font-size="18" font-weight="600" fill="#142e46" text-anchor="start">物理地址</text>
+<rect x="176" y="87" width="317" height="48" rx="8" fill="#dfedff"/>
+<text x="334.5" y="117.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页框号 12 位</text>
+<rect x="496" y="87" width="317" height="48" rx="8" fill="#d7f4e9"/>
+<text x="654.5" y="117.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页内偏移 12 位</text>
+<text x="24" y="184" font-size="18" font-weight="600" fill="#142e46" text-anchor="start">最简页表项</text>
+<rect x="176" y="154" width="317" height="48" rx="8" fill="#dfedff"/>
+<text x="334.5" y="184.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">页框号 12 位</text>
+<rect x="496" y="154" width="113" height="48" rx="8" fill="#ffedd0"/>
+<text x="552.5" y="184.12" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">有效 1 位</text>
+<text x="416" y="239" font-size="19" font-weight="600" fill="#142e46" text-anchor="middle">16 MB ÷ 4 KB = 4096 个页框，编号从 0 到 4095。</text>
+<text x="420" y="285" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">偏移由原地址提供。表项只需 13 位，逐项按整字节存储至少 2 B。</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 112" width="704" height="224" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>只用 1 字节的末页留下 4095 字节碎片</title>
+<rect x="-6" y="-6" width="352" height="112" fill="#fff" rx="6"/>
+<rect x="10" y="30" width="320" height="42" rx="3" fill="#fde68a" />
+<rect x="10" y="30" width="3" height="42" fill="#2563eb" />
+<path d="M11 30 V15 H60" stroke="#2563eb" stroke-width="1.5" fill="none" />
+<text x="65" y="19" font-size="11" fill="#2563eb">实际使用1字节（放大示意）</text>
+<text x="175" y="55" text-anchor="middle" font-size="13" fill="#92400e">内部碎片：4095字节</text>
+<text x="170" y="92" text-anchor="middle" font-size="12" fill="currentColor">整个页面：4096字节</text>
+</svg>

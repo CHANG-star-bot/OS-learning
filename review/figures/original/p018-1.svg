@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 157" width="704" height="314" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>256 KB 分成一对 128 KB 的伙伴</title>
+<rect x="-6" y="-6" width="352" height="157" fill="#fff" rx="6"/>
+<rect x="100" y="5" width="140" height="38" rx="5" fill="#64748b" />
+<text x="170" y="29" text-anchor="middle" font-size="13" fill="white">256 KB</text>
+<path d="M170 43 V58 H90 V73 M170 58 H250 V73" stroke="#94a3b8" stroke-width="1.5" fill="none" />
+<rect x="25" y="73" width="130" height="38" rx="5" fill="#2563eb" />
+<rect x="185" y="73" width="130" height="38" rx="5" fill="#bbf7d0" />
+<text x="90" y="97" text-anchor="middle" font-size="12" fill="white">128 KB（A）</text>
+<text x="250" y="97" text-anchor="middle" font-size="12" fill="#166534">128 KB（空闲）</text>
+<path d="M90 116 V124 H250 V116" stroke="currentColor" fill="none" />
+<text x="170" y="140" text-anchor="middle" font-size="12" fill="currentColor">互为伙伴</text>
+</svg>

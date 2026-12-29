@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 147" width="704" height="294" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>时间片用完，运行回到就绪</title>
+<rect x="-6" y="-6" width="352" height="147" fill="#fff" rx="6"/>
+<rect x="15" y="45" width="95" height="45" rx="6" stroke="#2563eb" fill="#2563eb" fill-opacity=".08" />
+<text x="62.5" y="72" text-anchor="middle" font-size="14" fill="currentColor">就绪态</text>
+<rect x="230" y="45" width="95" height="45" rx="6" stroke="#16a34a" fill="#16a34a" fill-opacity=".08" />
+<text x="277.5" y="72" text-anchor="middle" font-size="14" fill="currentColor">运行态</text>
+<path d="M110 55 H228 m-6 -4 l6 4 -6 4" stroke="#16a34a" fill="none" stroke-width="1.7" />
+<text x="170" y="43" font-size="12" text-anchor="middle" fill="#16a34a">获得时间片</text>
+<path d="M230 82 H112 m6 -4 l-6 4 6 4" stroke="#d97706" fill="none" stroke-width="1.7" />
+<text x="170" y="102" font-size="12" text-anchor="middle" fill="#d97706">时间片耗尽</text>
+</svg>

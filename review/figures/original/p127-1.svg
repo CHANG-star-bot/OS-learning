@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 192" width="704" height="384" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>蔬菜和肉都买齐才能做饭</title>
+<rect x="-6" y="-6" width="352" height="192" fill="#fff" rx="6"/>
+<rect x="5" y="10" width="140" height="62" rx="6" stroke="#2563eb" fill="#2563eb" fill-opacity=".09" />
+<text x="75" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程A</text>
+<text x="75" y="54" text-anchor="middle" font-size="13" fill="currentColor">买菜</text>
+<rect x="195" y="10" width="140" height="62" rx="6" stroke="#2563eb" fill="#2563eb" fill-opacity=".09" />
+<text x="265" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程B</text>
+<text x="265" y="54" text-anchor="middle" font-size="13" fill="currentColor">买肉</text>
+<path d="M75 73 V91 H170 V113 M265 73 V91 H170 M165 107 L170 113 L175 107" stroke="currentColor" stroke-width="1.5" fill="none" />
+<rect x="100" y="115" width="140" height="60" rx="6" stroke="#16a34a" fill="#16a34a" fill-opacity=".1" />
+<text x="170" y="139" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程C</text>
+<text x="170" y="160" text-anchor="middle" font-size="13" fill="currentColor">做饭</text>
+</svg>

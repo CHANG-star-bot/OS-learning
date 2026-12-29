@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>第 40 条指令后，为什么轮到 C？</title>
+<rect x="0" y="0" width="840" height="340" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">第 40 条指令后，为什么轮到 C？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">3.pdf · 第 5 页</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="24" y="94" font-size="18" font-weight="550" fill="#48637a" text-anchor="start">每格下方是执行轨迹的序号。浅灰格表示分派器在工作。</text>
+<rect x="23" y="118" width="85" height="45" rx="8" fill="#dfedff"/>
+<text x="65.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">A</text>
+<text x="65" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">1–6</text>
+<rect x="111" y="118" width="85" height="45" rx="8" fill="#e9eff5"/>
+<text x="153.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">分派</text>
+<text x="153" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">7–12</text>
+<rect x="199" y="118" width="85" height="45" rx="8" fill="#ffedd0"/>
+<text x="241.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">B</text>
+<text x="241" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">13–16</text>
+<rect x="287" y="118" width="85" height="45" rx="8" fill="#e9eff5"/>
+<text x="329.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">分派</text>
+<text x="329" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">17–22</text>
+<rect x="375" y="118" width="85" height="45" rx="8" fill="#d7f4e9"/>
+<text x="417.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">C</text>
+<text x="417" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">23–28</text>
+<rect x="463" y="118" width="85" height="45" rx="8" fill="#e9eff5"/>
+<text x="505.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">分派</text>
+<text x="505" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">29–34</text>
+<rect x="551" y="118" width="85" height="45" rx="8" fill="#dfedff"/>
+<text x="593.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">A</text>
+<text x="593" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">35–40</text>
+<rect x="639" y="118" width="85" height="45" rx="8" fill="#e9eff5"/>
+<text x="681.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">分派</text>
+<text x="681" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">41–46</text>
+<rect x="727" y="118" width="85" height="45" rx="8" fill="#d7f4e9"/>
+<text x="769.5" y="146.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">C</text>
+<text x="769" y="188" font-size="16" font-weight="500" fill="#48637a" text-anchor="middle">47 起</text>
+<path d="M240 200 L240 225" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M240 225 L235.21932421871205 217.37470400087926" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M240 225 L244.78067578128795 217.37470400087926" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="72" y="232" width="366" height="45" rx="8" fill="#ffedd0"/>
+<text x="255" y="260.28" font-size="17" font-weight="650" fill="#99500c" text-anchor="middle">B 还在等 I/O，给 CPU 也跑不了</text>
+<path d="M771 200 L771 225" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M771 225 L766.219324218712 217.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M771 225 L775.780675781288 217.37470400087926" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="453" y="232" width="361" height="45" rx="8" fill="#d7f4e9"/>
+<text x="633.5" y="260.28" font-size="17" font-weight="650" fill="#09695e" text-anchor="middle">C 已就绪，从地址 12006 继续</text>
+<text x="420" y="317" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">先看能不能运行，再看排队顺序。格宽相同，实际执行条数以标出的序号为准。</text>
+</svg>

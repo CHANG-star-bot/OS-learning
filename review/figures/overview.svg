@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 337" width="840" height="337" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>等一页数据，串起五个知识点</title>
+<rect x="0" y="0" width="840" height="337" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">等一页数据，串起五个知识点</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">跨章复习</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="24" y="87" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="144.66666666666669" y="119.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">A 执行读指令</text>
+<rect x="299.33333333333337" y="87" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="420.00000000000006" y="119.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">MMU 查页表</text>
+<path d="M271.33333333333337 113 L293.33333333333337 113" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 113 L285.70803733421263 117.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 113 L285.70803733421263 108.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="87" width="241.33333333333334" height="53" rx="8" fill="#ffedd0"/>
+<text x="695.3333333333334" y="119.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">所需页不在内存</text>
+<path d="M546.6666666666667 113 L568.6666666666667 113" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 113 L561.041370667546 117.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 113 L561.041370667546 108.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M695 144 L695 181" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M695 181 L690.219324218712 173.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M695 181 L699.780675781288 173.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="573" y="188" width="241" height="50" rx="8" fill="#ffedd0"/>
+<text x="693.5" y="219.46" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">A 阻塞</text>
+<rect x="298" y="188" width="241" height="50" rx="8" fill="#d7f4e9"/>
+<text x="418.5" y="219.46" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">B 可获得 CPU</text>
+<rect x="24" y="188" width="241" height="50" rx="8" fill="#d7f4e9"/>
+<text x="144.5" y="219.46" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">磁盘传回数据</text>
+<path d="M565 213 L548 213" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M548 213 L555.6252959991208 208.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M548 213 L555.6252959991208 217.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M291 213 L272 213" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M272 213 L279.62529599912074 208.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M272 213 L279.62529599912074 217.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M144 245 L144 264" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M144 264 L139.21932421871205 256.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M144 264 L148.78067578128795 256.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="270" width="241.33333333333334" height="53" rx="8" fill="#eee7ff"/>
+<text x="144.66666666666669" y="302.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">A 回到就绪</text>
+<rect x="299.33333333333337" y="270" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="420.00000000000006" y="302.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">再次被调度</text>
+<path d="M271.33333333333337 296 L293.33333333333337 296" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 296 L285.70803733421263 300.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 296 L285.70803733421263 291.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="270" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="695.3333333333334" y="302.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">重试原指令</text>
+<path d="M546.6666666666667 296 L568.6666666666667 296" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 296 L561.041370667546 300.7806757812879" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 296 L561.041370667546 291.2193242187121" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

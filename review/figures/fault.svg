@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" width="840" height="430" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>读到不在内存的页 7，CPU 会一直等吗？</title>
+<rect x="0" y="0" width="840" height="430" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">读到不在内存的页 7，CPU 会一直等吗？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 22 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="24" y="86" width="241.33333333333334" height="53" rx="8" fill="#dfedff"/>
+<text x="144.66666666666669" y="118.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">A 访问页 7</text>
+<rect x="299.33333333333337" y="86" width="241.33333333333334" height="53" rx="8" fill="#ffedd0"/>
+<text x="420.00000000000006" y="118.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">硬件报告缺页</text>
+<path d="M271.33333333333337 112 L293.33333333333337 112" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 112 L285.70803733421263 116.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M293.33333333333337 112 L285.70803733421263 107.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="574.6666666666667" y="86" width="241.33333333333334" height="53" rx="8" fill="#d7f4e9"/>
+<text x="695.3333333333334" y="118.62" font-size="18" font-weight="650" fill="#142e46" text-anchor="middle">内核确认访问合法</text>
+<path d="M546.6666666666667 112 L568.6666666666667 112" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 112 L561.041370667546 116.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M568.6666666666667 112 L561.041370667546 107.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="25" y="181" font-size="18" font-weight="650" fill="#142e46" text-anchor="start">进程 A</text>
+<text x="25" y="247" font-size="18" font-weight="650" fill="#142e46" text-anchor="start">CPU</text>
+<text x="25" y="313" font-size="17" font-weight="650" fill="#142e46" text-anchor="start">磁盘与 OS</text>
+<rect x="120" y="152" width="106" height="44" rx="8" fill="#dfedff"/>
+<text x="173" y="179.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">运行</text>
+<rect x="230" y="152" width="266" height="44" rx="8" fill="#ffedd0"/>
+<text x="363" y="179.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">阻塞，等页 7</text>
+<rect x="500" y="152" width="146" height="44" rx="8" fill="#eee7ff"/>
+<text x="573" y="179.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">就绪</text>
+<rect x="650" y="152" width="152" height="44" rx="8" fill="#dfedff"/>
+<text x="726" y="179.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">运行</text>
+<rect x="120" y="218" width="106" height="44" rx="8" fill="#dfedff"/>
+<text x="173" y="245.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">执行 A</text>
+<rect x="230" y="218" width="266" height="44" rx="8" fill="#d7f4e9"/>
+<text x="363" y="245.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">可调度其他任务 B</text>
+<rect x="500" y="218" width="146" height="44" rx="8" fill="#d7f4e9"/>
+<text x="573" y="245.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">仍可能运行 B</text>
+<rect x="650" y="218" width="152" height="44" rx="8" fill="#dfedff"/>
+<text x="726" y="245.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">A 重试指令</text>
+<rect x="120" y="284" width="106" height="44" rx="8" fill="#e9eff5"/>
+<text x="173" y="311.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle"></text>
+<rect x="230" y="284" width="266" height="44" rx="8" fill="#ffedd0"/>
+<text x="363" y="311.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">读取页 7</text>
+<rect x="500" y="284" width="302" height="44" rx="8" fill="#e9eff5"/>
+<text x="651" y="311.78" font-size="17" font-weight="650" fill="#142e46" text-anchor="middle">完成，更新页表后唤醒 A</text>
+<text x="420" y="366" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">有空框就装入。无空框时，先选牺牲页，必要时保存其修改。</text>
+<text x="420" y="407" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">例子假设必须从磁盘读。缺页来自当前指令，磁盘完成则是设备发来的外部中断。</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 395" width="840" height="395" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>五名学生和一名老师，谁在等谁？</title>
+<rect x="0" y="0" width="840" height="395" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">五名学生和一名老师，谁在等谁？</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 10 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="150" y="97" font-size="20" font-weight="700" fill="#2259a6" text-anchor="middle">学生 × 5</text>
+<text x="689" y="97" font-size="20" font-weight="700" fill="#09695e" text-anchor="middle">教师 × 1</text>
+<rect x="24" y="117" width="251" height="56" rx="8" fill="#dfedff"/>
+<text x="149.5" y="151.12" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">进门后 V(student)</text>
+<rect x="565" y="117" width="251" height="56" rx="8" fill="#d7f4e9"/>
+<text x="690.5" y="151.12" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">P(student) × 5</text>
+<text x="420" y="138" font-size="17" font-weight="500" fill="#48637a" text-anchor="middle">到齐才能发卷</text>
+<path d="M287 153 L552 153" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M552 153 L544.3747040008792 157.78067578128795" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M552 153 L544.3747040008792 148.21932421871205" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="190" width="251" height="56" rx="8" fill="#dfedff"/>
+<text x="149.5" y="224.12" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">P(paper) 后答题</text>
+<rect x="565" y="190" width="251" height="56" rx="8" fill="#d7f4e9"/>
+<text x="690.5" y="224.12" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">发卷后 V(paper) × 5</text>
+<text x="420" y="211" font-size="17" font-weight="500" fill="#48637a" text-anchor="middle">一人一份试卷</text>
+<path d="M552 226 L287 226" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M287 226 L294.62529599912074 221.21932421871205" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M287 226 L294.62529599912074 230.78067578128795" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="24" y="263" width="251" height="56" rx="8" fill="#dfedff"/>
+<text x="149.5" y="297.12" font-size="18" font-weight="650" fill="#2259a6" text-anchor="middle">交卷后 V(submit)</text>
+<rect x="565" y="263" width="251" height="56" rx="8" fill="#d7f4e9"/>
+<text x="690.5" y="297.12" font-size="18" font-weight="650" fill="#09695e" text-anchor="middle">P(submit) × 5</text>
+<text x="420" y="284" font-size="17" font-weight="500" fill="#48637a" text-anchor="middle">全部交齐才能封卷</text>
+<path d="M287 299 L552 299" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M552 299 L544.3747040008792 303.7806757812879" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M552 299 L544.3747040008792 294.2193242187121" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420" y="338" font-size="19" font-weight="600" fill="#142e46" text-anchor="middle">学生交完即可离场。老师要等齐、封卷后再离场。</text>
+<text x="420" y="372" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">出入门只允许一人，过门才拿 mutex。等人或等卷时，门要留给别人用。</text>
+</svg>

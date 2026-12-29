@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 486" width="840" height="486" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img">
+<title>七状态队列，缺事件和缺内存要分开看</title>
+<rect x="0" y="0" width="840" height="486" rx="16" fill="#f7fafc"/>
+<rect x="22" y="21" width="6" height="26" rx="3" fill="#09695e"/>
+<text x="42" y="43" font-size="24" font-weight="700" fill="#142e46" text-anchor="start">七状态队列，缺事件和缺内存要分开看</text>
+<text x="815" y="42" font-size="16" font-weight="600" fill="#48637a" text-anchor="end">第 06 课</text>
+<path d="M24 63 L816 63" stroke="#dce6ed" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="26" y="86" width="126" height="54" rx="8" fill="#e9eff5"/>
+<text x="89" y="119.46000000000001" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">新建</text>
+<rect x="211" y="86" width="167" height="54" rx="8" fill="#d7f4e9"/>
+<text x="294.5" y="119.46000000000001" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">就绪队列</text>
+<rect x="465" y="86" width="140" height="54" rx="8" fill="#dfedff"/>
+<text x="535" y="119.46000000000001" font-size="19" font-weight="650" fill="#2259a6" text-anchor="middle">运行</text>
+<rect x="689" y="86" width="127" height="54" rx="8" fill="#e9eff5"/>
+<text x="752.5" y="119.46000000000001" font-size="19" font-weight="650" fill="#142e46" text-anchor="middle">退出</text>
+<path d="M157 113 L205 113" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M205 113 L197.37470400087926 117.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M205 113 L197.37470400087926 108.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="182" y="100" font-size="14" font-weight="500" fill="#48637a" text-anchor="middle">接纳</text>
+<path d="M384 100 L459 100" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M459 100 L451.37470400087926 104.78067578128795" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M459 100 L451.37470400087926 95.21932421871205" stroke="#2259a6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="421" y="89" font-size="14" font-weight="500" fill="#2259a6" text-anchor="middle">调度</text>
+<path d="M459 129 L384 129" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M384 129 L391.62529599912074 124.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M384 129 L391.62529599912074 133.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="421" y="150" font-size="14" font-weight="500" fill="#48637a" text-anchor="middle">时间片到</text>
+<path d="M612 113 L682 113" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M682 113 L674.3747040008792 117.78067578128795" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M682 113 L674.3747040008792 108.21932421871205" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="648" y="101" font-size="14" font-weight="500" fill="#48637a" text-anchor="middle">终止</text>
+<rect x="485" y="221" width="231" height="54" rx="8" fill="#ffedd0"/>
+<text x="600.5" y="254.46" font-size="19" font-weight="650" fill="#99500c" text-anchor="middle">各事件的阻塞队列</text>
+<path d="M534 147 L534 214" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M534 214 L529.219324218712 206.37470400087926" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M534 214 L538.780675781288 206.37470400087926" stroke="#99500c" stroke-width="2.4" stroke-linecap="round"/>
+<text x="546" y="185" font-size="16" font-weight="550" fill="#99500c" text-anchor="start">等待事件</text>
+<path d="M478 248 L345 248" stroke="#09695e" stroke-width="2" stroke-linecap="round"/>
+<path d="M345 248 L345 147" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M345 147 L349.7806757812879 154.62529599912074" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M345 147 L340.2193242187121 154.62529599912074" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="411" y="237" font-size="16" font-weight="500" fill="#09695e" text-anchor="middle">事件发生</text>
+<rect x="89" y="359" width="217" height="53" rx="8" fill="#d7f4e9"/>
+<text x="197.5" y="391.96" font-size="19" font-weight="650" fill="#09695e" text-anchor="middle">就绪 / 挂起队列</text>
+<rect x="485" y="359" width="231" height="53" rx="8" fill="#ffedd0"/>
+<text x="600.5" y="391.96" font-size="19" font-weight="650" fill="#99500c" text-anchor="middle">阻塞 / 挂起队列</text>
+<path d="M478 385 L313 385" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M313 385 L320.62529599912074 380.2193242187121" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M313 385 L320.62529599912074 389.7806757812879" stroke="#09695e" stroke-width="2.4" stroke-linecap="round"/>
+<text x="396" y="375" font-size="17" font-weight="500" fill="#09695e" text-anchor="middle">事件发生</text>
+<path d="M88 147 L88 289" stroke="#aabacc" stroke-width="2" stroke-linecap="round"/>
+<path d="M88 289 L132 289" stroke="#aabacc" stroke-width="2" stroke-linecap="round"/>
+<path d="M132 289 L132 352" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M132 352 L127.21932421871205 344.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M132 352 L136.78067578128795 344.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="101" y="213" font-size="16" font-weight="500" fill="#48637a" text-anchor="start">先挂起</text>
+<path d="M226 147 L226 352" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M226 352 L221.21932421871205 344.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M226 352 L230.78067578128795 344.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M287 352 L287 147" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M287 147 L291.7806757812879 154.62529599912074" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M287 147 L282.2193242187121 154.62529599912074" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="218" y="323" font-size="16" font-weight="500" fill="#48637a" text-anchor="end">换出</text>
+<text x="295" y="323" font-size="16" font-weight="500" fill="#48637a" text-anchor="start">换入</text>
+<path d="M540 282 L540 352" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M540 352 L535.219324218712 344.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M540 352 L544.780675781288 344.37470400087926" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M601 352 L601 282" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M601 282 L605.780675781288 289.62529599912074" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M601 282 L596.219324218712 289.62529599912074" stroke="#48637a" stroke-width="2.4" stroke-linecap="round"/>
+<text x="532" y="323" font-size="16" font-weight="500" fill="#48637a" text-anchor="end">换出</text>
+<text x="609" y="323" font-size="16" font-weight="500" fill="#48637a" text-anchor="start">换入</text>
+<text x="420" y="463" font-size="18" font-weight="550" fill="#48637a" text-anchor="middle">挂起时等到数据，从右下到左下。还要换入、调度才能运行。图中只画常用路径。</text>
+</svg>

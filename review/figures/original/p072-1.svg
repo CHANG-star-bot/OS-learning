@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 172 127" width="344" height="254" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>两把锁以相反顺序申请</title>
+<rect x="-6" y="-6" width="172" height="127" fill="#fff" rx="6"/>
+<rect x="5" y="20" width="45" height="32" rx="5" stroke="#dc2626" fill="#dc2626" fill-opacity=".08" />
+<rect x="110" y="20" width="45" height="32" rx="5" stroke="#dc2626" fill="#dc2626" fill-opacity=".08" />
+<text x="27" y="40" text-anchor="middle" font-size="13" fill="currentColor">P0</text>
+<text x="132" y="40" text-anchor="middle" font-size="13" fill="currentColor">P1</text>
+<path d="M50 28 H108 m-5 -4 l5 4 -5 4 M110 45 H52 m5 -4 l-5 4 5 4" stroke="#dc2626" fill="none" />
+<text x="80" y="20" text-anchor="middle" font-size="10" fill="#dc2626">等待B</text>
+<text x="80" y="61" text-anchor="middle" font-size="10" fill="#dc2626">等待A</text>
+<text x="27" y="76" text-anchor="middle" font-size="10" fill="currentColor">持有A</text>
+<text x="132" y="76" text-anchor="middle" font-size="10" fill="currentColor">持有B</text>
+<text x="80" y="105" text-anchor="middle" font-size="13" fill="#dc2626">循环等待</text>
+</svg>

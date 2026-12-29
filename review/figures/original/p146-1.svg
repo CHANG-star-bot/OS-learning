@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 260" width="704" height="520" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>Cache 命中与未命中的两条路</title>
+<rect x="-6" y="-6" width="352" height="260" fill="#fff" rx="6"/>
+<rect x="111" y="5" width="118" height="33" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".1" />
+<text x="170" y="26" font-size="12" text-anchor="middle" fill="currentColor">CPU请求数据</text>
+<path d="M170 38 V53" stroke="currentColor" />
+<polygon points="170,53 246,88 170,123 94,88" stroke="#2563eb" fill="#2563eb" fill-opacity=".08" />
+<text x="170" y="85" text-anchor="middle" font-size="12" fill="currentColor">Cache中</text>
+<text x="170" y="100" text-anchor="middle" font-size="12" fill="currentColor">有数据吗？</text>
+<path d="M94 88 H63 V146 M246 88 H278 V146" stroke="currentColor" fill="none" />
+<text x="75" y="80" font-size="11" fill="#16a34a">有</text>
+<text x="253" y="80" font-size="11" fill="#d97706">没有</text>
+<rect x="7" y="146" width="116" height="40" rx="5" stroke="#16a34a" fill="#16a34a" fill-opacity=".12" />
+<text x="65" y="163" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">命中 Hit</text>
+<text x="65" y="178" text-anchor="middle" font-size="10" fill="currentColor">直接读取</text>
+<rect x="219" y="146" width="114" height="40" rx="5" stroke="#d97706" fill="#d97706" fill-opacity=".12" />
+<text x="276" y="163" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">未命中 Miss</text>
+<text x="276" y="178" text-anchor="middle" font-size="10" fill="currentColor">从下一级获取</text>
+<path d="M276 186 V201" stroke="currentColor" />
+<rect x="219" y="201" width="114" height="37" rx="5" stroke="#64748b" fill="#64748b" fill-opacity=".1" />
+<text x="276" y="224" text-anchor="middle" font-size="11" fill="currentColor">加载并重新访问</text>
+</svg>

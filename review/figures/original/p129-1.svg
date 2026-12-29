@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 352 112" width="704" height="224" color="#172536" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>下载完成后才能打印</title>
+<rect x="-6" y="-6" width="352" height="112" fill="#fff" rx="6"/>
+<rect x="5" y="5" width="118" height="76" rx="6" stroke="#2563eb" fill="#2563eb" fill-opacity=".08" />
+<text x="64" y="29" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程A</text>
+<text x="64" y="54" text-anchor="middle" font-size="13" fill="currentColor">打印文件</text>
+<rect x="217" y="5" width="118" height="76" rx="6" stroke="#16a34a" fill="#16a34a" fill-opacity=".08" />
+<text x="276" y="29" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">进程B</text>
+<text x="276" y="54" text-anchor="middle" font-size="13" fill="currentColor">下载文件</text>
+<path d="M215 43 H125 M132 38 L125 43 L132 48" stroke="currentColor" fill="none" stroke-width="1.5" />
+<text x="170" y="31" text-anchor="middle" font-size="10" fill="currentColor">下载完成</text>
+<text x="170" y="97" text-anchor="middle" font-size="11" fill="currentColor">B必须先完成下载，A才能打印</text>
+</svg>
